@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aphelion Core Technologies is the studio of Ash J. Ryker: one builder and a team of AI agents making games and technology for people.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09080c">
+  <title>Aphelion Core Technologies</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript>
+    <style>
+      @media (max-width: 800px) {
+        .nav-toggle { display: none !important; }
+        .site-nav {
+          display: flex !important;
+          position: static !important;
+          flex-flow: row wrap;
+          background: transparent !important;
+          border: 0 !important;
+          box-shadow: none !important;
+          padding: 0 !important;
+          min-width: 0 !important;
+        }
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="11" fill="none" stroke="#e8c48c" stroke-width="1.4"/>
+          <ellipse cx="16" cy="16" rx="11" ry="4.2" fill="none" stroke="#b9a6ff" stroke-width="1.1" transform="rotate(-28 16 16)"/>
+          <circle cx="16" cy="16" r="2.1" fill="#f3d7a6"/>
+          <circle cx="26.4" cy="13.4" r="1.8" fill="#c4b6ff"/>
+        </svg>
+        <span translate="no">Aphelion</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
+        <a href="#studio">How it's built</a>
+        <a href="https://github.com/hutchinsjordan7-debug" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="site-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Studio of <span translate="no">Ash J. Ryker</span></p>
+          <h1 id="site-title" translate="no">
+            <span class="line">Aphelion</span>
+            <span class="line">Core Technologies</span>
+          </h1>
+          <p class="tagline">One builder and a team of AI agents, making games and technology for people.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See the work</a>
+            <a class="btn btn-secondary" href="#open-source">Open source</a>
+          </div>
+        </div>
+        <figure class="orrery">
+          <svg class="orrery-svg" viewBox="0 0 560 560" aria-hidden="true">
+            <defs>
+              <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f6e2bf" stop-opacity="0.95"/>
+                <stop offset="42%" stop-color="#e8c48c" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#e8c48c" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="violet-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#c4b6ff" stop-opacity="0.85"/>
+                <stop offset="100%" stop-color="#c4b6ff" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <g fill="#f4efe6">
+              <circle cx="48" cy="72" r="1.2" opacity="0.75"/>
+              <circle cx="130" cy="36" r="1" opacity="0.4"/>
+              <circle cx="504" cy="84" r="1.3" opacity="0.65"/>
+              <circle cx="452" cy="156" r="1" opacity="0.35"/>
+              <circle cx="72" cy="470" r="1.1" opacity="0.5"/>
+              <circle cx="512" cy="438" r="1.2" opacity="0.55"/>
+              <circle cx="292" cy="34" r="1" opacity="0.4"/>
+              <circle cx="36" cy="250" r="1" opacity="0.3"/>
+              <circle cx="528" cy="286" r="1" opacity="0.45"/>
+              <circle cx="176" cy="522" r="1" opacity="0.35"/>
+              <circle cx="400" cy="500" r="1.1" opacity="0.4"/>
+            </g>
+            <ellipse cx="280" cy="280" rx="232" ry="94" fill="none" stroke="#e8c48c" stroke-opacity="0.5" stroke-width="1.25" transform="rotate(-32 280 280)"/>
+            <circle cx="280" cy="280" r="196" fill="none" stroke="#b9a6ff" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="2 11"/>
+            <g class="orbit-spin">
+              <circle cx="280" cy="280" r="148" fill="none" stroke="#e8c48c" stroke-opacity="0.62" stroke-width="1.25"/>
+              <circle cx="428" cy="280" r="22" fill="url(#violet-glow)"/>
+              <circle cx="428" cy="280" r="6.5" fill="#c4b6ff"/>
+              <circle cx="132" cy="280" r="3.4" fill="#f3d7a6"/>
+            </g>
+            <circle cx="280" cy="280" r="52" fill="url(#sun-glow)"/>
+            <circle cx="280" cy="280" r="11" fill="#f6e2bf"/>
+            <circle cx="276" cy="276" r="3" fill="#fff8ec" opacity="0.85"/>
+          </svg>
+          <figcaption>Aphelion, the farthest point in an orbit.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">01</p>
+          <div>
+            <h2 id="projects-title">Projects</h2>
+            <p class="lede">Each card states where the work stands. The longer notes are on the <a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts" target="_blank" rel="noopener noreferrer">concept pages<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+          </div>
+        </header>
+        <ul class="project-grid" role="list">
+          <li class="li-falls" role="listitem">
+            <article class="card card-falls reveal">
+              <div class="card-top">
+                <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M7 38h34"/>
+                  <path d="M11 38V23h7v15"/>
+                  <path d="M20 38V15h9v23"/>
+                  <path d="M31 38V21h7v17"/>
+                  <circle cx="36.5" cy="11.5" r="3.1"/>
+                  <path d="M36.5 11.5V9.4M36.5 11.5h1.7"/>
+                </svg>
+                <p class="status status-build">In development</p>
+              </div>
+              <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts/blob/main/concepts/the-falls-syndicate.md" target="_blank" rel="noopener noreferrer">The Falls Syndicate<span class="sr-only">, read the concept (opens in a new tab)</span></a></h3>
+              <p>An open-world crime game set in 1952 Seattle. The city runs in real time, and it remembers you.</p>
+              <p class="meta">Unreal Engine 5</p>
+              <p class="card-cta" aria-hidden="true">Read the concept</p>
+            </article>
+          </li>
+          <li class="li-alcatraz" role="listitem">
+            <article class="card reveal">
+              <div class="card-top">
+                <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M6 34c4.2-7 8.8-10 18-10s13.8 3 18 10"/>
+                  <path d="M8 38h32"/>
+                  <path d="M22 24V12h4v12"/>
+                  <path d="M18 14.5h12"/>
+                  <path d="M24 12V8"/>
+                  <circle cx="24" cy="7" r="1.3" fill="#c4b6ff" stroke="none"/>
+                </svg>
+                <p class="status status-concept">Concept</p>
+              </div>
+              <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts/blob/main/concepts/alcatraz.md" target="_blank" rel="noopener noreferrer">Alcatraz<span class="sr-only">, read the concept (opens in a new tab)</span></a></h3>
+              <p>An original prison game set on the real island, from 1934 to 1963.</p>
+              <p class="card-cta" aria-hidden="true">Read the concept</p>
+            </article>
+          </li>
+          <li class="li-shelter" role="listitem">
+            <article class="card reveal">
+              <div class="card-top">
+                <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <circle cx="15" cy="15" r="4.2"/>
+                  <path d="M15 6.2v2.4M15 21.2v2.4M6.4 15H8.8M21.2 15h2.4M9 9l1.6 1.6M19.2 19.2 20.8 20.8M21 9l-1.6 1.6"/>
+                  <rect x="26" y="26" width="14" height="11" rx="2"/>
+                  <path d="M29 31.5h8"/>
+                  <path d="M7 41c2.3-1.5 3.5-1.5 5.8 0s3.5 1.5 5.8 0 3.5-1.5 5.8 0"/>
+                </svg>
+                <p class="status status-concept">Concept</p>
+              </div>
+              <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts/blob/main/concepts/shelterkin-pi5-node.md" target="_blank" rel="noopener noreferrer">Shelterkin Pi 5 node<span class="sr-only">, read the concept (opens in a new tab)</span></a></h3>
+              <p>A solar Raspberry Pi 5 with mesh texting, offline first-aid AI, flood and water sensors, and an offline school library.</p>
+              <p class="meta">Software prototype</p>
+              <p class="card-cta" aria-hidden="true">Read the concept</p>
+            </article>
+          </li>
+          <li class="li-desktop" role="listitem">
+            <article class="card reveal">
+              <div class="card-top">
+                <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <rect x="8" y="10" width="32" height="21" rx="2"/>
+                  <path d="M5 33.5h38"/>
+                  <path d="M18 38h12"/>
+                  <circle cx="24" cy="20.5" r="2.1" fill="#c4b6ff" stroke="none"/>
+                </svg>
+                <p class="status status-concept">Concept</p>
+              </div>
+              <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts/blob/main/concepts/aphelion-desktop.md" target="_blank" rel="noopener noreferrer">Aphelion Desktop<span class="sr-only">, read the concept (opens in a new tab)</span></a></h3>
+              <p>A custom laptop interface with built-in AI.</p>
+              <p class="card-cta" aria-hidden="true">Read the concept</p>
+            </article>
+          </li>
+          <li class="li-neural" role="listitem">
+            <article class="card reveal">
+              <div class="card-top">
+                <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                  <circle cx="12" cy="24" r="4"/>
+                  <circle cx="36" cy="24" r="4"/>
+                  <path d="M16 24c4.6-8.5 11.4-8.5 16 0"/>
+                  <path d="M16 24c4.6 8.5 11.4 8.5 16 0" opacity="0.45"/>
+                </svg>
+                <p class="status status-early">Very early concept</p>
+              </div>
+              <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/aphelion-core-concepts/blob/main/concepts/neural-bridge.md" target="_blank" rel="noopener noreferrer">Aphelion Neural Bridge<span class="sr-only">, read the concept (opens in a new tab)</span></a></h3>
+              <p>Details are held.</p>
+              <p class="card-cta" aria-hidden="true">Read the concept</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="open-source" aria-labelledby="oss-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">02</p>
+          <div>
+            <h2 id="oss-title">Open source</h2>
+            <p class="lede">Software that is public.</p>
+          </div>
+        </header>
+        <article class="oss reveal">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="16" y="6" width="16" height="36" rx="3"/>
+            <path d="M20 11h8"/>
+            <circle cx="24" cy="36" r="1.3" fill="#c4b6ff" stroke="none"/>
+            <path d="M24 18.5c2.3 1.8 2.3 5 0 6.8"/>
+            <path d="M24 15.2c3.8 2.8 3.8 8.4 0 11.2" opacity="0.65"/>
+          </svg>
+          <div class="oss-copy">
+            <h3 translate="no"><a href="https://github.com/hutchinsjordan7-debug/nfc-reader" target="_blank" rel="noopener noreferrer">NFC Reader<span class="sr-only">, view on GitHub (opens in a new tab)</span></a></h3>
+            <p id="nfc-desc">An Android app that reads and writes NFC tags, with password encryption.</p>
+          </div>
+          <p class="card-cta" aria-hidden="true">View on GitHub</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="studio" aria-labelledby="studio-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">03</p>
+          <div>
+            <h2 id="studio-title">How it's built</h2>
+          </div>
+        </header>
+        <div class="studio-layout reveal">
+          <div class="studio-copy">
+            <p>Aphelion Core Technologies is one builder, <span translate="no">Ash J. Ryker</span>. He plans and coordinates his games and humanitarian technology with Grok, which runs a team of AI agents.</p>
+            <p>Grok is the planning and coordinating team for the studio.</p>
+          </div>
+          <dl class="studio-facts">
+            <div>
+              <dt>Builder</dt>
+              <dd translate="no">Ash J. Ryker</dd>
+            </div>
+            <div>
+              <dt>Planning and coordination</dt>
+              <dd>Grok, with a team of AI agents</dd>
+            </div>
+            <div>
+              <dt>Work</dt>
+              <dd>Games and humanitarian technology</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <p>© 2026 Aphelion Core Technologies</p>
+      <a href="https://github.com/hutchinsjordan7-debug" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>

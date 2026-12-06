@@ -286,10 +286,17 @@ svg {
   margin-top: 0.55rem;
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(2.7rem, 6.6vw, 6rem);
-  line-height: 0.9;
-  letter-spacing: 0.015em;
+  font-size: clamp(2.85rem, 7.2vw, 6.4rem);
+  line-height: 0.88;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
+}
+
+.hero h1 .line-sub {
+  font-size: 0.52em;
+  letter-spacing: 0.045em;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .hero h1::after {
@@ -437,6 +444,7 @@ h2 {
 .lede a {
   color: var(--gold-bright);
   text-underline-offset: 0.2em;
+  white-space: nowrap;
 }
 
 .project-grid {
@@ -584,6 +592,11 @@ h3 {
   font-size: 0.875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.card > p.card-cta,
+.oss .card-cta {
+  margin-top: auto;
 }
 
 .card-cta {
@@ -782,28 +795,32 @@ h3 {
     display: inline-flex;
   }
 
+  .header-bar {
+    flex-wrap: wrap;
+  }
+
   .site-nav {
     display: none;
-    position: absolute;
-    top: calc(100% - 0.35rem);
-    right: 0;
+    position: static;
     flex-direction: column;
-    align-items: stretch;
+    align-items: flex-start;
+    width: 100%;
     gap: 0;
-    min-width: 15.5rem;
-    padding: 0.4rem;
-    background: #14121a;
-    border: 1px solid rgba(232, 196, 140, 0.38);
-    border-radius: 14px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    margin-top: 0;
+    padding: 0.2rem 0 0.85rem;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .site-nav.is-open {
     display: flex;
+    border-top: 1px solid rgba(232, 196, 140, 0.2);
   }
 
   .site-nav a {
-    padding: 0.2rem 0.8rem;
+    padding: 0.15rem 0.1rem;
   }
 
   .oss {
